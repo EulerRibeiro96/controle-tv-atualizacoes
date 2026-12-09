@@ -1,7 +1,7 @@
 {
-    "versao":  "0.6.0",
-    "codigo":  7,
-    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.0/ControleTV-0.6.0.apk",
-    "sha256":  "a424571ce602046787c2f16c8ef5729c7b12ba9015b4d9551c5b416919e61a42",
-    "novidades":  "Atualização sozinha pela internet (instala quando sai do app). Ligar a TV pelo pacote mágico pelo Wi-Fi, repetido até a TV responder. Registro ao segurar \u0027TV do quarto\u0027."
+    "versao":  "0.6.1",
+    "codigo":  8,
+    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.1/ControleTV-0.6.1.apk",
+    "sha256":  "18009a8576c07dd4ee3c2276c473c04b53d855abe5dbd639787df6bb52d4dd85",
+    "novidades":  "Igual à 0.6.0 (confere que a atualização sozinha funciona)."
 }
