@@ -1,7 +1,7 @@
 {
-    "versao":  "0.5.0",
-    "codigo":  5,
-    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.5.0/ControleTV-0.5.0.apk",
-    "sha256":  "6e9b8b491cd22eebd85ade5736e03b7186c63079490e1ab97fb34161430c6309",
-    "novidades":  "Primeira versão com atualização sozinha. Ligar a TV pelo pacote mágico, preso no Wi-Fi e repetido até a TV responder."
+    "versao":  "0.5.1",
+    "codigo":  6,
+    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.5.1/ControleTV-0.5.1.apk",
+    "sha256":  "a920169baeb632258ddb9110ef00f0fd59debb4be54e1ba583541b69fe5d7f88",
+    "novidades":  "Teste do atualizador (igual à 0.5.0)."
 }
