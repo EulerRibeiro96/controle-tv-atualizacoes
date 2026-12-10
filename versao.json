@@ -1,7 +1,7 @@
 {
-    "versao":  "0.6.2",
-    "codigo":  9,
-    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.2/ControleTV-0.6.2.apk",
-    "sha256":  "7a53d7bf43183d2b98251c486a1b32a72354d17f7338a47cfb2e6228b48b1f08",
-    "novidades":  "Ligar: depois do pacote mágico manda \u0027ligar tela\u0027 e confere em 3 s (reconecta e repete se precisar); depois de 45 s sem conseguir avisa em vez de ficar \u0027Ligando a TV…\u0027 para sempre."
+    "versao":  "0.6.3",
+    "codigo":  10,
+    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.3/ControleTV-0.6.3.apk",
+    "sha256":  "863b5a36bd6bf0bbbc56d0ac691953c1c7c17bcd19374814d7835640364163ce",
+    "novidades":  "Ligar: se o Android recusar prender o sinal no Wi-Fi, manda do jeito normal (antes não mandava nada) e anota o motivo no registro."
 }
