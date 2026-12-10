@@ -1,7 +1,7 @@
 {
-    "versao":  "0.6.1",
-    "codigo":  8,
-    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.1/ControleTV-0.6.1.apk",
-    "sha256":  "18009a8576c07dd4ee3c2276c473c04b53d855abe5dbd639787df6bb52d4dd85",
-    "novidades":  "Igual à 0.6.0 (confere que a atualização sozinha funciona)."
+    "versao":  "0.6.2",
+    "codigo":  9,
+    "apk":  "https://github.com/EulerRibeiro96/controle-tv-atualizacoes/releases/download/v0.6.2/ControleTV-0.6.2.apk",
+    "sha256":  "7a53d7bf43183d2b98251c486a1b32a72354d17f7338a47cfb2e6228b48b1f08",
+    "novidades":  "Ligar: depois do pacote mágico manda \u0027ligar tela\u0027 e confere em 3 s (reconecta e repete se precisar); depois de 45 s sem conseguir avisa em vez de ficar \u0027Ligando a TV…\u0027 para sempre."
 }
